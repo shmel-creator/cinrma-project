@@ -1,2 +1,2 @@
-# cinrma-project
+# cinema-project
 Учебный проект PHTT
